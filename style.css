@@ -24,6 +24,7 @@
 
 #sidebar>ul{
     list-style-type: none;
+    margin-top: 20px;
 }
 
 #sidebar>ul>li{
