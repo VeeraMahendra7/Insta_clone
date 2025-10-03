@@ -43,7 +43,49 @@
 #main-scrollable{
     height: 100vh;
     width: 80%;
-    background-color: rgb(216, 157, 17);
+    /* background-color: rgb(216, 157, 17); */
     overflow: hidden;
     overflow-y: scroll;
+    padding: 30px;
+}
+
+.story-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 60%;
+    padding: 10px 20px;
+    /* background-color: white;
+    border: 1px solid black; */
+
+}
+
+.story{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stories-image{
+    background-color: white;
+    height: 66px;
+    width: 66px;
+    border-radius: 50%;
+    border: 3px solid pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.story>p{
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.stories-image>img{
+    height: 56px;
+    width: 56px;
+    border-radius: 50%;
+    background-size: 100% 100%;
 }
