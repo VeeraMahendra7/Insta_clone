@@ -15,6 +15,7 @@
     width: 20%;
     display: flex;
     flex-direction: column;
+    border-right: 1px solid #DBDBDB;
 }
 
 #sidebar>img{
@@ -47,13 +48,14 @@
     overflow: hidden;
     overflow-y: scroll;
     padding: 30px;
+    position: relative;
 }
 
 .story-section{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 60%;
+    width: 50%;
     padding: 10px 20px;
     /* background-color: white;
     border: 1px solid black; */
@@ -88,4 +90,282 @@
     width: 56px;
     border-radius: 50%;
     background-size: 100% 100%;
+}
+
+footer{
+    width: 319px;
+    position: absolute;
+    right: 46px;
+    top: 50px;
+    /* background-color: pink; */
+    /* border: 1px solid black; */
+}
+
+#user_profile{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 5px; */
+}
+
+#user_profile_left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#user_profile_left>img{
+    height: 56px;
+    width: 56px;
+    border-radius: 50%;
+    margin-right: 17px;
+}
+
+#user_profile_left > div > h4{
+    color: #262626;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+#user_profile_left > div > p{
+    color: #8e8e8e;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+#user_profile > a{
+    color: #0095f6;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16px;
+    text-decoration: none;
+}
+
+#footer_suggestions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 12px 0px;
+}
+
+#footer_suggestions>h5{
+    color: #8E8E8E;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+#footer_suggestions>a{
+    color: #262626;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 16px;
+    text-decoration: none;
+}
+
+#user_suggestions{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.suggestion_div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.suggestion_div_left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 17px;
+}
+
+.suggestion_userimg{
+    height: 32px;
+    width: 32px;
+    background-color: #2d2d2d;
+    border-radius: 50%;
+    margin-left: 5px;
+}
+
+.suggestion_div_left > div > h4{
+    color: #262626;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+.suggestion_div_left > div > p{
+    color: #8E8E8E;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 16px;
+}
+
+.suggestion_div > a{
+    color: #0095f6;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+    text-decoration: none;
+}
+
+.footer_links{
+    margin: 10px 0px;
+}
+
+.footer_links > a{
+    color: #c7c7c7;
+    font-size: 12px;
+    line-height: 16px;
+    text-decoration: none;
+}
+
+#footer_copyright > p{
+    color: #c7c7c7;
+    font-size: 12px;
+    line-height: 16px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+#post{
+    width: 460px;
+    /* border: 1px solid black; */
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.post_header{
+    padding: 8px 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.post_header > div{
+    display: flex;
+    align-items: center;
+}
+
+.user_image{
+    background-color: white;
+    height: 46px;
+    width: 46px;
+    border-radius: 50%;
+    border: 2px solid pink;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.user_image > img{
+    height: 38px;
+    width: 38px;
+    border-radius: 50%;
+    background-size: 100% 100%;
+}
+
+.header_username {
+    color: #8e8e8e;
+    margin: 0px 4px 0px 10px;
+    font-size: 14px;
+}
+
+.post_header > div > img {
+    height: 22px;
+    width: 22px;
+}
+
+.header_time {
+    color: #8E8E8E;
+    font-size: 14px;
+    line-height: 18px;
+    margin-left: 6px;
+}
+
+.post_header > img {
+    height: 25px;
+    width: 32px;
+}
+
+.post_image > img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.post_buttons {
+    width: 100%;
+    height: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post_buttons ion-icon{
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.post_buttons > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.post_footer {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #DBDBDB;
+    padding: 5px;
+}
+
+.likes_count {
+    color: #262626;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 18px;
+}
+
+.caption {
+    margin-top: 6px;
+    color: #262626;
+    font-size: 14px;
+    line-height: 18px;
+}
+
+.translation_option {
+    margin-top: 6px;
+    color: #262626;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+}
+
+.comment_count {
+    margin-top: 5px;
+    color: #8e8e8e;
+    font-size: 13px;
+    line-height: 18px;
+}
+
+.comments {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 6px;
+}
+
+.comments > p {
+    color: #262626;
+    font-size: 14px;
+    line-height: 18px;
 }
